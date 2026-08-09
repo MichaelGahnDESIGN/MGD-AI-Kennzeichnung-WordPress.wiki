@@ -19,6 +19,7 @@ Grenzen des Plugins. Sie ist eine Produktdokumentation, keine Rechtsberatung.
 ## Inhalte
 
 - [Installation und Updates](Installation-und-Updates)
+- [Repository-Umbenennung](Repository-Umbenennung)
 - [Kennzeichnen und Vorschau](Kennzeichnen-und-Vorschau)
 - [Divi, Beitragsbilder und Blogmodule](Divi,-Beitragsbilder-und-Blogmodule)
 - [Hintergrundbilder und Shortcodes](Hintergrundbilder-und-Shortcodes)

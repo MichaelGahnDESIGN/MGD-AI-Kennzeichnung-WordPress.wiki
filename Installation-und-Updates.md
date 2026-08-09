@@ -16,6 +16,14 @@
 Ein Upgrade über dieselbe ZIP ersetzt die Plugin-Dateien. Die gespeicherten
 Kennzeichnungswerte an Bildern und die globalen Einstellungen bleiben erhalten.
 
+### Geplante Repository-Umbenennung
+
+Vor der Umbenennung des GitHub-Repositories ist Version **1.0.2** auf allen
+verwalteten WordPress-Installationen einzuspielen. Diese Übergangsversion kennt
+bereits den neuen Update-Endpunkt, wird aber noch über die bisherige Adresse
+ausgeliefert. Nach der Umbenennung erhalten diese Installationen weitere
+Updates wieder wie gewohnt über WordPress. Eine Deinstallation ist nicht nötig.
+
 ### Namensänderung ab Version 1.0.1
 
 Die sichtbare Produktbezeichnung wurde in **MGD AI Kennzeichnung WordPress**
