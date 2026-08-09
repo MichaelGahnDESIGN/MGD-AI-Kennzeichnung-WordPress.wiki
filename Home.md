@@ -1,6 +1,6 @@
-# MGD KI-Bildkennzeichnung
+# MGD AI Kennzeichnung WordPress
 
-MGD KI-Bildkennzeichnung ergänzt die WordPress-Mediathek um eine klare,
+MGD AI Kennzeichnung WordPress ergänzt die WordPress-Mediathek um eine klare,
 barrierefreundliche Kennzeichnung für Bilder mit KI-Bezug. Die Auswahl wird
 direkt am Medien-Anhang gespeichert; das sichtbare Label wird erst im Frontend
 ausgegeben. Die Originalbilddatei bleibt immer unverändert.
@@ -23,6 +23,7 @@ Grenzen des Plugins. Sie ist eine Produktdokumentation, keine Rechtsberatung.
 - [Divi, Beitragsbilder und Blogmodule](Divi,-Beitragsbilder-und-Blogmodule)
 - [Hintergrundbilder und Shortcodes](Hintergrundbilder-und-Shortcodes)
 - [Einstellungen und AI-Philosophie](Einstellungen-und-AI-Philosophie)
+- [WordPress-Edition 1.0.1](WordPress-Edition-1.0.1)
 - [Sicherheit, Datenschutz und Rechtliches](Sicherheit,-Datenschutz-und-Rechtliches)
 - [Fehlersuche und Support](Fehlersuche-und-Support)
 - [Entwicklung und Architektur](Entwicklung-und-Architektur)

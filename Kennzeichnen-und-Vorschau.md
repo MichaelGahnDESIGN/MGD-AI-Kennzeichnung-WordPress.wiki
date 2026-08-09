@@ -10,6 +10,11 @@
 | Mit KI bearbeitet | `AI MODIFIED` | Ein vorhandenes Bild wurde wesentlich mit KI verändert. |
 | Deepfake / täuschend echt | `AI DEEPFAKE` | Das Bild kann einen authentischen Eindruck erwecken. |
 
+Die sichtbaren Texte können zentral auf Deutsch, Englisch oder automatisch nach
+der WordPress-Sprache ausgegeben werden. Die Tabelle zeigt die englische
+Variante; ein deutscher Status „Mit KI erstellt“ lautet beispielsweise
+`MIT KI ERSTELLT`.
+
 Die Auswahl ist eine redaktionelle Entscheidung. Das Plugin kann weder die
 Herkunft eines Bilds erkennen noch eine rechtliche Einordnung ersetzen.
 

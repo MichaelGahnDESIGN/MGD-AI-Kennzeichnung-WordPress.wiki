@@ -1,6 +1,6 @@
 # Einstellungen und AI-Philosophie
 
-Die zentrale Verwaltung liegt unter **Medien → KI-Bildkennzeichnung**. Sie ist
+Die zentrale Verwaltung liegt unter **Medien → AI Kennzeichnung**. Sie ist
 für Personen mit WordPress-Administrationsrechten vorgesehen.
 
 ## Einstellungen
@@ -12,11 +12,31 @@ Hier werden globale Ausgangswerte für alle Labels festgelegt:
 - Eckenradius
 - Glasunschärfe
 - Standard-Position und Standard-Glas-Variante
+- Sprache der sichtbaren Labels
 
 Die Werte sind auf sinnvolle Grenzen begrenzt. Freier CSS-Code lässt sich hier
 nicht eintragen. Die globalen Werte gestalten das gemeinsame Erscheinungsbild;
 Status, Position und Glas-Variante können am einzelnen Bild weiterhin bewusst
 abweichen.
+
+## Sprache der sichtbaren Labels
+
+Die Label-Ausgabe lässt sich zentral festlegen:
+
+- **Automatisch:** Bei einer deutschen WordPress-Sprache (`de_*`) erscheinen
+  deutsche Texte, sonst englische.
+- **Deutsch:** Gibt Labels wie `MIT KI ERSTELLT` aus.
+- **Englisch:** Gibt Labels wie `AI GENERATED` aus.
+
+Der Bildstatus selbst bleibt dabei unverändert. Ein Sprachwechsel schreibt
+weder Bilddateien noch die Status-, Positions- oder Glas-Metadaten um.
+
+## Lokale Verwaltungs-Vorschau
+
+Die rechte Vorschaukarte reagiert sofort auf Änderungen an Sprache, Position,
+Glas-Variante, Schriftgröße und Abständen. Sie arbeitet ausschließlich im
+Browser, sendet keine Anfrage und speichert nichts. Erst **Globale Standards
+speichern** übernimmt die Werte.
 
 ## CSS-Klassen
 
