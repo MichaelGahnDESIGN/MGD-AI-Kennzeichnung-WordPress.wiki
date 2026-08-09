@@ -29,5 +29,5 @@ Grenzen des Plugins. Sie ist eine Produktdokumentation, keine Rechtsberatung.
 - [Fehlersuche und Support](Fehlersuche-und-Support)
 - [Entwicklung und Architektur](Entwicklung-und-Architektur)
 
-Das Projekt liegt auf [GitHub](https://github.com/MichaelGahnDESIGN/MGD-AI-Image-Labels).
+Das Projekt liegt auf [GitHub](https://github.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-WordPress).
 Für technische Hilfe steht der [Support von Michael Gahn DESIGN](https://michael-gahn.de/support/) bereit.

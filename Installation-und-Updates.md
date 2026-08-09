@@ -8,7 +8,7 @@
 
 ## Installation per ZIP
 
-1. Die passende Release-ZIP auf der [Release-Seite](https://github.com/MichaelGahnDESIGN/MGD-AI-Image-Labels/releases) herunterladen.
+1. Die passende Release-ZIP auf der [Release-Seite](https://github.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-WordPress/releases) herunterladen.
 2. In WordPress **Plugins → Installieren → Plugin hochladen** öffnen.
 3. ZIP auswählen, installieren und **MGD AI Kennzeichnung WordPress** aktivieren.
 4. Unter **Medien → Mediathek** einen Anhang öffnen und einen Teststatus speichern.
@@ -16,13 +16,12 @@
 Ein Upgrade über dieselbe ZIP ersetzt die Plugin-Dateien. Die gespeicherten
 Kennzeichnungswerte an Bildern und die globalen Einstellungen bleiben erhalten.
 
-### Geplante Repository-Umbenennung
+### Repository-Umbenennung
 
-Vor der Umbenennung des GitHub-Repositories ist Version **1.0.2** auf allen
-verwalteten WordPress-Installationen einzuspielen. Diese Übergangsversion kennt
-bereits den neuen Update-Endpunkt, wird aber noch über die bisherige Adresse
-ausgeliefert. Nach der Umbenennung erhalten diese Installationen weitere
-Updates wieder wie gewohnt über WordPress. Eine Deinstallation ist nicht nötig.
+Die Umbenennung nach `MGD-AI-Kennzeichnung-WordPress` wurde nach der
+Aktualisierung aller verwalteten Websites auf 1.0.2 abgeschlossen. Version
+**1.0.3** ist der erste reguläre Release über den neuen Update-Kanal. Eine
+Deinstallation ist nicht nötig.
 
 ### Namensänderung ab Version 1.0.1
 
