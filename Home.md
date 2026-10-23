@@ -31,3 +31,5 @@ Grenzen des Plugins. Sie ist eine Produktdokumentation, keine Rechtsberatung.
 
 Das Projekt liegt auf [GitHub](https://github.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-WordPress).
 Für technische Hilfe steht der [Support von Michael Gahn DESIGN](https://michael-gahn.de/support/) bereit.
+
+- [Neue Plugin-Kollektion: Bedienung, Datenquelle und Sicherheit](Plugin-Kollektion)
