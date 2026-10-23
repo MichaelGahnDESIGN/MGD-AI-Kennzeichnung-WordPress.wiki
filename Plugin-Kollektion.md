@@ -34,7 +34,11 @@ Paketvertrag, PHP-/JavaScript-Syntax und Secret-Scan des neuen Katalogcodes best
 
 Diese Umsetzung gehört zur GitHub-Version 1.0.6. Die WordPress.org-Kandidaten bleiben getrennt; es wird keine Kundenwebsite direkt installiert oder verändert. Die Prüfung fand vor der Veröffentlichung in der isolierten Testinstallation statt.
 
+## Nachprüfung des WordPress-Updatecaches
+
+Nach einem echten Update kann WordPress noch ein altes Angebot im Update-Transient halten. Seit Version 1.0.7 bietet die Karte nur dann eine Aktualisierung an, wenn die angebotene Version tatsächlich neuer als die installierte ist. Gleiche oder ältere Angebote sowie fehlende Angaben werden ausgeblendet. Sieben Regressionstests decken gleiche, ältere, neuere Patch-/Minorversionen, leere/fehlende Werte und fehlende Rechte ab.
+
 
 ![Lokale Testansicht der Plugin-Kollektion](https://raw.githubusercontent.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-WordPress/main/docs/plugin-katalog-vorschau.png)
 
-Aktuelles Release: https://github.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-WordPress/releases/tag/v1.0.6
+Aktuelles Release: https://github.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-WordPress/releases/tag/v1.0.7
